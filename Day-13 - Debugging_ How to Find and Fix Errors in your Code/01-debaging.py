@@ -51,3 +51,10 @@ def mutate(a_list):
 
 mutate([1, 2, 3, 4, 5, 8, 13])
 #In this bug we have to got the final result like this [2, 4, 6, 8, 10, 16, 26]. so fix this bug. you have to simply like this by using the clic the tap and add the indentetion into this line of code. b_list.append(new_item)
+
+
+#Tips of dibagging 
+#7-Take a break.
+#8-Ask a Friend.
+#9-Run Often.
+#10-Ask StackOverFlow.
