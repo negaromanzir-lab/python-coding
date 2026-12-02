@@ -1,4 +1,4 @@
-# PEMDASLR = paranteses, exponentiols, mult, div, add, sub, Left, Right
+# PEMDASLR = paranteses, exponentials, mult, div, add, sub, Left, Right
 # () -> ** -> * / -> + - 
 3 + 5 #addition
 7 - 3 #sub
@@ -12,7 +12,7 @@ print(2**2)
 print(3 * 3 + 3 / 3 - 3)
 print(3 / 3 - 3 * 3 + 3)
 
-# so how we can chengi this line of code into low to higher priorty
-#just by putting into the parantences 
+# so how we can changi this line of code into low to higher priorty
+#just by putting into the parantences
 
 print(3 / (3 - 3) * (3 + 3))
