@@ -9,11 +9,28 @@ tim.shape("turtle")
 tim.color("red")
 tim.speed("fastest")
 
+def move_forwards():
+		tim.forward(10)
+
+def move_backward():
+		tim.backward(10)
+
+def turn_counter_clockwise():
+		tim.left(10)
+
+def turn_clockwise():
+		tim.right(10)
+
+def clear():
+		tim.clear()
+		tim.penup()
+		tim.home()
+		tim.pendown()
+
 screen.listen()
-screen.onkey(key="w", fun=lambda: tim.forward(10))
-screen.onkey(key="s", fun=lambda: tim.backward(10))
-screen.onkey(key="a", fun=lambda: tim.left(10))
-screen.onkey(key="d", fun=lambda: tim.right(10))
-screen.onkey(key="c", fun=lambda: tim.clear())
-screen.onkey(key="e", fun=lambda: screen.bye())
+screen.onkey(move_forwards, "w")
+screen.onkey(move_backward, "s")
+screen.onkey(turn_counter_clockwise, "a")
+screen.onkey(turn_clockwise, "d")
+screen.onkey(clear, "c")
 screen.exitonclick()
