@@ -1,1 +1,0 @@
-#1, screen setup and create snake body
