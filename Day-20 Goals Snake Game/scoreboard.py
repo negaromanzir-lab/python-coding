@@ -9,8 +9,12 @@ class Scoreboard(Turtle):
 				self.goto(0, 270)  # Move the scoreboard to the top of the screen
 				self.write(f"Score: {self.score}", align="center", font=("Arial", 24, "normal"))
 				self.hideturtle()
+				self.update_score()	# Display the initial score
+
+		def update_score(self):
+				self.write(f"Score: {self.score}", align="center", font=("Arial", 24, "normal"))
 
 		def increase_score(self):
 				self.score += 1
 				self.clear()  # Clear the previous score
-				self.write(f"Score: {self.score}", align="center", font=("Arial", 24, "normal"))
+				self.update_score()  # Update the displayed score
