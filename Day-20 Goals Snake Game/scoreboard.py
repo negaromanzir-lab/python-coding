@@ -1,4 +1,6 @@
 from turtle import Turtle
+ALIGNMENT = "center"  # Define a constant for alignment
+FONT = ("Arial", 24, "normal")  # Define a constant for font
 
 class Scoreboard(Turtle):
 		def __init__(self):
@@ -12,7 +14,7 @@ class Scoreboard(Turtle):
 				self.update_score()	# Display the initial score
 
 		def update_score(self):
-				self.write(f"Score: {self.score}", align="center", font=("Arial", 24, "normal"))
+				self.write(f"Score: {self.score}", align= ALIGNMENT, font=FONT)
 
 		def increase_score(self):
 				self.score += 1
