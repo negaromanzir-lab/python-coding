@@ -30,7 +30,7 @@ while game_is_on:
 	# Detect collision with food
 	if snake.head.distance(food) < 15:
 		food.refresh()
-		#snake.extend()
+		snake.extend()
 		scoreboard.increase_score()
 
 	# Detect collision with wall
