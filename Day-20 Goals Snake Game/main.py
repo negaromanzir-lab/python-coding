@@ -41,9 +41,7 @@ while game_is_on:
 	# Detect collision with tail
 	# Check if the head collides with any segment in the tail
 	for segment in snake.segments[1:]:
-		if segment == snake.head:
-			continue
-		elif snake.head.distance(segment) < 10:
+		if snake.head.distance(segment) < 10:
 			game_is_on = False
 			scoreboard.game_over()
 
