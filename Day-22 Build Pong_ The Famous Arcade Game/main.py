@@ -2,6 +2,7 @@
 #step -02 =  create and move the paddles
 from turtle import Turtle, Screen
 import time
+from paddle import Paddle
 
 screen = Screen()
 screen.title("Pong Game")
@@ -9,24 +10,14 @@ screen.bgcolor("black")
 screen.setup(width=800, height=600)
 screen.tracer(0)  # turn off the screen updates for smoother animation
 
-paddle = Turtle()
-paddle.shape("square")
-paddle.color("white")
-paddle.shapesize(stretch_wid=5, stretch_len=1)
-paddle.penup()
-paddle.goto(350, 0)
-
-def go_up():
-		new_y = paddle.ycor() + 20
-		paddle.goto(paddle.xcor(), new_y)
-
-def go_down():
-		new_y = paddle.ycor() - 20
-		paddle.goto(paddle.xcor(), new_y)
+r_paddle = Paddle((350, 0))  # right paddle
+l_paddle = Paddle((-350, 0))  # left paddle
 
 screen.listen()
-screen.onkey(go_up, "Up")
-screen.onkey(go_down, "Down")
+screen.onkey(r_paddle.go_up, "Up")
+screen.onkey(r_paddle.go_down, "Down")
+screen.onkey(l_paddle.go_up, "w")
+screen.onkey(l_paddle.go_down, "s")
 
 game_is_on = True
 while game_is_on:
